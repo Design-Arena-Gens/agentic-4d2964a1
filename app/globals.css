@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; }
+html, body { height: 100%; }
+body { margin: 0; font-family: 'Noto Nastaliq Urdu', serif; background: #0b1220; color: #e6e6e6; }
+.container { max-width: 64rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+.card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3); backdrop-filter: blur(6px); }
+h1 { font-weight: 700; font-size: 2rem; margin: 0 0 0.75rem; letter-spacing: 0.5px; }
+p.lead { margin: 0 0 1.25rem; color: #aab3c5; font-size: 1rem; }
+.story { font-size: 1.6rem; line-height: 2.4rem; }
+.footer { margin-top: 2rem; display: flex; gap: 0.75rem; align-items: center; color: #93a4c3; font-size: 0.95rem; }
+.badge { background: linear-gradient(135deg, #1f3b73, #602a9f); color: #e9e9ff; padding: 0.35rem 0.65rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); font-size: 0.85rem; }
+@media (max-width: 640px) { .story { font-size: 1.35rem; line-height: 2.1rem; } }
